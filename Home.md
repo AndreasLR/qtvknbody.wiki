@@ -14,12 +14,16 @@ In short, the program works like this:
 
 [[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/path4572.png|alt=octocat]]
 
-## Hardware requirements: A graphics card that supports Vulkan. See for example https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility
+## Hardware requirements 
+A graphics card that supports Vulkan. See for example https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility
 
-## Build instructions:
+## Build instructions
 Windows: Make sure you have the latest Vulkan SDK and graphics card drivers.  
+Linux: Make sure you have the latest Vulkan libraries and graphics drivers from your package manager.
 
-## Binaries:
+The easiest thing to do next is to open the .pro file using the QtCreator IDE and build it from there.
+
+## Binaries
 A pre-compiled 64-bit binary for Windows can be found in the "Releases" tab. It should work out-of-the-box. Hopefully. 
 
 [[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/screenshot_nbody_2016_08_15_15_27_52.png|alt=octocat]]
