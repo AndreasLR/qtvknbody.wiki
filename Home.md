@@ -1,3 +1,5 @@
+[[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/screenshot_nbody_2016_08_15_15_24_22.png|alt=octocat]]
+
 Welcome to the qtvknbody wiki!
 
 This is a Qt program that uses the Vulkan API to render a classical N-body simulation. Both graphics and compute shaders are employed. Graphical enhancements include bloom and high dynamic range rendering (hdr).
@@ -7,4 +9,7 @@ The program draws inspiration and uses some code from the following examples and
 * Sascha Willems' Vulkan examples on Github (https://github.com/SaschaWillems/Vulkan).
 
 The program works like this:
+
 [[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/path4572.png|alt=octocat]]
+
+[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/screenshot_nbody_2016_08_15_15_27_52.png]
