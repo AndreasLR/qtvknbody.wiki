@@ -12,4 +12,4 @@ The program works like this:
 
 [[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/path4572.png|alt=octocat]]
 
-[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/screenshot_nbody_2016_08_15_15_27_52.png]
+[[https://github.com/AndreasReiten/qtvknbody/blob/master/doc/screenshot_nbody_2016_08_15_15_27_52.png|alt=octocat]]
